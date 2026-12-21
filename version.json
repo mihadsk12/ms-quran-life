@@ -1,12 +1,11 @@
 {
-  "latestVersion": "1.0.2",
-  "versionCode": 57,
-  "updateType": "apk",
-  "force": false,
-  "title": "MS Quran-Life Update",
-  "whatsNew": [
-    "Naya Islamic App Icon add kiya gaya hai"
-  ],
-  "htmlUrl": "https://raw.githubusercontent.com/mihadsk12/ms-quran-life/main/index.html",
-  "apkUrl": "https://github.com/mihadsk12/ms-quran-life/releases/download/v1.0.2/MS_Quran_Life.apk"
+"updateType": "apk",
+"title": "MS Quran-Life Update",
+"latestVersion": "1.0.6",
+"versionCode": 61,
+"force": false,
+"apkUrl": "https://github.com/mihadsk12/ms-quran-life/releases/download/v1.0.6/MS_Quran_Life.apk",
+"whatsNew": [
+"Naya app icon aur live voice update"
+]
 }
